@@ -42,7 +42,7 @@
   "dependencies": {
     "@feathersjs/jscodeshift": "^0.5.0",
     "@feathersjs/tools": "^0.1.7",
-    "lodash": "^4.17.15",
+    "lodash": "^4.18.1",
     "node-dir": "^0.1.17",
     "pluralize": "^8.0.0",
     "randomstring": "^1.1.5",
